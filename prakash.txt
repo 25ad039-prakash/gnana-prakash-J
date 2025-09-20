@@ -1,0 +1,5 @@
+the degree of polymerization (DP) is a term used in polymer chemistry to describe the number of repeating units (monomers) in a polymer chain.
+
+🔹 Definition:
+
+Degree of Polymerization (DP) = Total number of monomer units in a polymer chain.
